@@ -1,0 +1,104 @@
+/*
+ * NotifyMe!, a Vencord plugin
+ * Copyright (c) 2026 scynthe
+ * Author: scynthe (Discord ID: 1395105329317941382)
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
+ * Original work by scynthe. You may redistribute and modify it under the
+ * terms of the GPL-3.0-or-later, provided you keep this notice and credit
+ * the original author.
+ */
+
+.vc-history {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: var(--text-default);
+}
+
+.vc-history-filters {
+    display: flex;
+    gap: 8px;
+}
+
+.vc-history-day {
+    margin-top: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.vc-history-card {
+    display: flex;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    background: var(--background-mod-subtle);
+}
+
+.vc-history-time {
+    flex-shrink: 0;
+    min-width: 44px;
+    font-size: 12px;
+    line-height: 20px;
+    color: var(--text-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.vc-history-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    line-height: 20px;
+    overflow-wrap: anywhere;
+}
+
+.vc-history-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.vc-history-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.vc-history-badge {
+    margin-right: 6px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.vc-history-started {
+    background: #248046;
+}
+
+.vc-history-stopped {
+    background: #da373c;
+}
+
+.vc-history-changed {
+    background: #4752c4;
+}
+
+.vc-history-sub {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.vc-history-empty {
+    padding: 24px;
+    text-align: center;
+    color: var(--text-muted);
+}
