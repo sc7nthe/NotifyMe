@@ -2,7 +2,7 @@
 
 A [Vencord](https://vencord.dev) plugin that notifies you when a friend you monitor changes status or activity, and keeps a history of those changes.
 
-**Version:** 1.1.9 · **Author:** scynthe · **License:** GPL-3.0-or-later
+**Version:** 1.1.0 · **Author:** scynthe · **License:** GPL-3.0
 
 ## Features
 
@@ -22,7 +22,7 @@ NotifyMe! is a standalone plugin that you add to Vencord as a [custom plugin](ht
 
     ```sh
     cd src/userplugins
-    git clone <this-repository-url> notifyMe
+    git clone https://github.com/sc7nthe/NotifyMe.git notifyMe
     ```
 
 3. Build and inject:
